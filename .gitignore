@@ -1,0 +1,14 @@
+# Telegram login files. Anyone holding one of these can use the account.
+*.session
+*.session-journal
+settings.json
+
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.spec
+*.log
