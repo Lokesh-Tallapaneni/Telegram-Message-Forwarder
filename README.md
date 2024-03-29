@@ -4,6 +4,10 @@ A Windows desktop app that forwards new messages from your Telegram groups and c
 ones. It can also send one message to several chats at once. It works through your own Telegram
 account, not a bot.
 
+![Forwarding from two channels to two chats](docs/forward.png)
+
+The chats in these screenshots are examples.
+
 ## Before you start
 
 - Windows 10 or 11
@@ -21,6 +25,8 @@ account, not a bot.
 
 You only do steps 3 and 4 once.
 
+<img src="docs/sign-in.png" alt="Sign-in screen asking for a phone number" width="560">
+
 ## Forward messages
 
 Pick the chats to forward from and the chats to forward to, then press **Start forwarding**. Only
@@ -31,6 +37,13 @@ By default messages are sent as copies. Turn on **Show who wrote the message** t
 Telegram forward with the author's name.
 
 The app won't start if a chat is on both sides, because that would forward messages in a loop.
+
+## Send a custom message
+
+Open **Custom message**, write your text, pick the chats and press **Send message**. The app tells
+you if any chat didn't get it.
+
+<img src="docs/custom-message.png" alt="Writing one message to two groups" width="560">
 
 ## Keep your account safe
 
