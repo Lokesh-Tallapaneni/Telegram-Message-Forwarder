@@ -1,0 +1,6 @@
+-r requirements.txt
+flet-cli==1.2.2
+pyinstaller
+pytest
+pytest-asyncio
+ruff
