@@ -14,13 +14,13 @@ def show_network_issue_dialog():
     root.destroy()
 
 session = "session_name"
-client = TelegramClient(session, "YOUR_API_ID", "YOUR_API_HASH")
+client = TelegramClient(session, "YOUR_API_ID", "{API_TOKEN}")
 
 
 
 async def check_session():
     # Start Telethon session with the provided phone number
-    client = TelegramClient(session, "YOUR_API_ID", "YOUR_API_HASH")
+    client = TelegramClient(session, "YOUR_API_ID", "{API_TOKEN}")
     # Check if the phone number is valid
     try:
         await client.connect()
